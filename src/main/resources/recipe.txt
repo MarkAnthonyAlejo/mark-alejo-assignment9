@@ -1,0 +1,4 @@
+cookingMinutes,dairyFree,glutenFree,instructions,preparationMinutes,pricePerServing,readyInMinutes,servings,spoonacularScore,title,vegan,vegetarian
+30,true,true,"Mix ingredients and bake.",15,5.5,45,4,80.0,"Vegan Salad",true,true
+45,false,false,"Cook pasta and add sauce.",20,8.0,65,2,75.0,"Pasta Dish",false,false
+20,true,false,"Blend fruits and serve chilled.",10,3.0,30,2,85.0,"Fruit Smoothie",true,true
